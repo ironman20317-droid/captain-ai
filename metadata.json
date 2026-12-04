@@ -1,0 +1,6 @@
+{
+  "name": "CAPTAIN AI",
+  "description": "Your Digital Guardian. Every Email. Every Alert. Every Account. AI-powered phishing detection and digital account protection platform detecting suspicious emails, fraudulent messages, impersonation attempts, and malicious links with real-time alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
